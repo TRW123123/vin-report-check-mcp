@@ -2,9 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.aicarvideo/vin-report-check",
   "title": "VIN Report Check",
-  "description": "Free VIN decode via NHTSA vPIC plus a check for buyer-sent vehicle history report links.",
-  "version": "0.1.0",
+  "description": "Free VIN decode via NHTSA vPIC plus check for buyer-sent vehicle history report links.",
+  "version": "0.2.0",
   "websiteUrl": "https://aicarvideo.com",
+  "repository": {
+    "url": "https://github.com/TRW123123/vin-report-check-mcp",
+    "source": "github"
+  },
   "remotes": [
     {
       "type": "streamable-http",
